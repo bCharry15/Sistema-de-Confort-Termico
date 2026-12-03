@@ -1,0 +1,20 @@
+PROJECT_NAME           = "Sistema de Confort Termico"
+PROJECT_NUMBER         = 1.0
+PROJECT_BRIEF          = "Control de acceso RFID + clave y ventilacion por PMV - Arduino Mega 2560. Santiago Maje Bonilla, Brayan Stiven Charry Vela, Julian David Narvaez Canchala"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Spanish
+INPUT                  = .
+FILE_PATTERNS          = *.h *.cpp *.ino
+EXTENSION_MAPPING      = ino=C++
+EXTRACT_ALL            = NO
+EXTRACT_STATIC         = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_NO_PARAMDOC       = YES
+JAVADOC_AUTOBRIEF      = YES
+SOURCE_BROWSER         = YES
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = YES
+DOT_GRAPH_MAX_NODES    = 100
